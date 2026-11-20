@@ -13,9 +13,9 @@ export const publications = [
     type: "Journal",
     conference: "NetMAHIB",
     conferenceLink: "https://link.springer.com/journal/13721",
-    doi: "",
-    status: "Accepted",
-    date: "",
+    doi: "https://doi.org/10.1007/s13721-026-00917-x",
+    status: "Published",
+    date: "20 November 2026",
     tags: ["GNN", "Graph Neural Networks", "PyTorch", "Python"],
   },
   {
