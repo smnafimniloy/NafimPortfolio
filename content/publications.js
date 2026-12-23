@@ -47,7 +47,7 @@ export const publications = [
     conference: "ICEFronT",
     conferenceLink: "https://icefront.mbstu.ac.bd/",
     doi: "",
-    status: "Accepted",
+    status: "Presented",
     date: "",
     tags: ["Radiomics", "Explainable ML", "Medical Imaging", "Python"],
   },
